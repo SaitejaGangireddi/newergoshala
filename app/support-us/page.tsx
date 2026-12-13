@@ -2,17 +2,17 @@
 
 import Image from "next/image";
 import { useRef } from "react";
-import { Building2, QrCode, Mail, Phone, MapPin, CheckCircle2, Cake, CircleDot, Sparkles, Star, Award } from "lucide-react";
+import { Building2, QrCode, CheckCircle2, Cake, CircleDot, Sparkles, Star, Award } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 const tiers = [
-  { amount: "₹501", title: "Gow Pooja", desc: "Sponsor a special cow worship ceremony at our goshala." },
-  { amount: "₹1,500", title: "Monthly Cow Support", desc: "Covers one month of food and care expenses for one cow." },
-  { amount: "₹5,001", title: "Daily Expenses", desc: "Covers one day's expenses for all the cows in our goshala." },
-  { amount: "₹12,001", title: "Special Contribution", desc: "Your simple act of love - a gentle scratch for Gau Mata - purifies the soul and creates cosmic harmony." },
-  { amount: "₹60,001", title: "Gow Dhanam", desc: "Donate a cow and calf directly to the Gowshala or sponsor their care." },
-  { amount: "₹1,00,001 & above", title: "Infrastructure Support", desc: "Help construct sheds, water tanks, fencings etc., in memory of your ancestors or loved ones." },
+  { amount: "₹1,116", title: "Gow Pooja", desc: "Sponsor a special cow worship ceremony at our goshala." },
+  { amount: "₹2,800", title: "Adopting a Gow Mata", desc: "Covers one month of food, shelter, and care expenses for one Gow Mata." },
+  { amount: "₹9,000", title: "One Day Expenditure", desc: "Covers one full day's expenditure for all the Gow Matas in our goshala." },
+  { amount: "₹12,000", title: "One Truck of Grass", desc: "Sponsor one full truckload of fresh green grass and fodder for our cows." },
+  { amount: "₹27,000", title: "One Lorry of Grass", desc: "Sponsor a full lorry load of nourishing grass to sustain the goshala." },
+  { amount: "₹65,000 to ₹75,000", title: "Gow Dhanam", desc: "Donate a cow and calf directly to the Gowshala or sponsor their complete care." },
 ];
 
 const sponsorOccasions = [
@@ -79,7 +79,7 @@ export default function SupportUsPage() {
       <section className="relative w-full py-16 px-6 lg:px-8 bg-[#2B0E05] border-y border-[#D4AF37]/20">
         <div className="mx-auto max-w-6xl">
           <div className="text-center mb-10">
-            <h2 className="font-serif text-2xl lg:text-3xl font-black text-[#FDFBF7]">Adopt a Cow</h2>
+            <h2 className="font-serif text-2xl lg:text-3xl font-black text-[#FDFBF7]">Adopt a Gow Mata</h2>
           </div>
           <div className="bg-[#1A0703] border-2 border-[#D4AF37]/40 p-8 rounded-sm shadow-2xl grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div className="relative h-[260px] w-full rounded-sm border border-[#D4AF37]/40 overflow-hidden shadow-xl">
@@ -87,7 +87,7 @@ export default function SupportUsPage() {
             </div>
             <div>
               <p className="font-sans text-xs lg:text-sm text-[#E8D3B4] leading-relaxed mb-4">
-                By adopting a cow for <strong className="text-[#FFD700]">₹1,500 per month</strong>, you can help provide food, shelter, and medical care for an abandoned cow. As an adopter, you will:
+                By adopting a Gow Mata for <strong className="text-[#FFD700]">₹2,800 per month</strong>, you can help provide food, shelter, and medical care for an abandoned cow. As an adopter, you will:
               </p>
               <ul className="space-y-2 font-sans text-xs text-[#FDFBF7] mb-6">
                 <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-[#FFD700]" /> Receive photos and updates of your adopted cow</li>
@@ -95,7 +95,7 @@ export default function SupportUsPage() {
                 <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-[#FFD700]" /> Have your name displayed at our goshala</li>
               </ul>
               <button onClick={scrollToPayment} className="px-6 py-2.5 bg-gradient-to-r from-[#D4AF37] via-[#FFD700] to-[#D4AF37] text-[#1A0703] text-xs font-black uppercase tracking-wider rounded-sm cursor-pointer">
-                Adopt a Cow Now
+                Adopt a Gow Mata Now
               </button>
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function SupportUsPage() {
           <div className="bg-[#2B0E05] border border-[#D4AF37]/40 p-8 rounded-sm shadow-2xl text-center">
             <h2 className="font-serif text-2xl lg:text-3xl font-bold text-[#FFD700] mb-3">Sponsor a Day</h2>
             <p className="font-sans text-xs lg:text-sm text-[#E8D3B4] leading-relaxed mb-6 max-w-xl mx-auto">
-              You can sponsor a full day's expenses (<strong className="text-[#FFD700]">₹5,001</strong>) for all the cows in our goshala for occasions like:
+              You can sponsor one day's expenditure (<strong className="text-[#FFD700]">₹9,000</strong>) for all the Gow Matas in our goshala for occasions like:
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-6">
               {sponsorOccasions.map((occ, idx) => (
@@ -159,7 +159,9 @@ export default function SupportUsPage() {
         <section className="relative w-full py-16 px-6 lg:px-8 bg-[#1A0703]">
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="font-serif text-2xl lg:text-3xl font-black text-[#FDFBF7] mb-4">Contact Us</h2>
-            <p className="font-sans text-xs text-[#E8D3B4]">Thiruthani Road, Podaturpet – 631208 | Phone: 9047215474 / 8778993820</p>
+            <p className="font-sans text-xs text-[#E8D3B4]">
+              Thiruthani Road, Podaturpet – 631208 | Phone: 9047215474 / 8778993820 | Email: gowsamraksh@gmail.com
+            </p>
           </div>
         </section>
       </div>

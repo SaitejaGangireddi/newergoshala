@@ -27,9 +27,9 @@ export default function Footer() {
               <span className="text-xs">❖</span> Quick Links
             </h4>
             <ul className="space-y-4 font-sans text-[15px] text-[#E8D3B4]">
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Home</Link></li>
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Our Cows</Link></li>
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Support Us</Link></li>
+              <li><Link href="/" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Home</Link></li>
+              <li><Link href="/our-cows" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Our Cows</Link></li>
+              <li><Link href="/support-us" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Support Us</Link></li>
             </ul>
           </div>
 
@@ -39,9 +39,9 @@ export default function Footer() {
               <span className="text-xs">❖</span> Support Options
             </h4>
             <ul className="space-y-4 font-sans text-[15px] text-[#E8D3B4]">
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Make a Donation</Link></li>
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Adopt a Cow</Link></li>
-              <li><Link href="#" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Sponsor a Day</Link></li>
+              <li><Link href="/support-us" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Gow Pooja (₹1,116)</Link></li>
+              <li><Link href="/support-us" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Adopt a Gow Mata (₹2,800/mo)</Link></li>
+              <li><Link href="/support-us" className="hover:text-[#FFD700] transition-colors flex items-center gap-2"><span className="text-[#8C6212]">›</span> Sponsor a Day (₹9,000)</Link></li>
             </ul>
           </div>
 
@@ -61,7 +61,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-4">
                 <Mail className="h-5 w-5 text-[#D4AF37] shrink-0 drop-shadow-[0_0_5px_#D4AF37]" />
-                <span>donate@gowsamrakshana.com</span>
+                <a href="mailto:gowsamraksh@gmail.com" className="hover:text-[#FFD700] transition-colors">gowsamraksh@gmail.com</a>
               </li>
             </ul>
           </div>

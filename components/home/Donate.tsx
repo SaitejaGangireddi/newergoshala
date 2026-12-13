@@ -1,22 +1,23 @@
 "use client";
 
+import Link from "next/link";
 import { Heart, Leaf, Sparkles } from "lucide-react";
 
 const helpOptions = [
   {
-    title: "Make a Donation",
-    icon: <Heart className="h-7 w-7" strokeWidth={1.5} />,
-    description: "Contribute any amount starting from ₹501 to help with daily expenses.",
-  },
-  {
-    title: "Adopt a Cow",
-    icon: <Leaf className="h-7 w-7" strokeWidth={1.5} />,
-    description: "₹1,500 per month to support one cow's food and medical expenses.",
-  },
-  {
     title: "Sponsor Gow Pooja",
     icon: <Sparkles className="h-7 w-7" strokeWidth={1.5} />,
-    description: "₹501 for special cow worship ceremonies.",
+    description: "₹1,116 for special cow worship ceremonies at our goshala.",
+  },
+  {
+    title: "Adopt a Gow Mata",
+    icon: <Leaf className="h-7 w-7" strokeWidth={1.5} />,
+    description: "₹2,800 per month to support one cow's food, shelter, and medical care.",
+  },
+  {
+    title: "Sponsor One Day",
+    icon: <Heart className="h-7 w-7" strokeWidth={1.5} />,
+    description: "₹9,000 to cover one full day's expenditure for all our Gow Matas.",
   }
 ];
 
@@ -78,9 +79,12 @@ export default function Donate() {
           </div>
 
           <div className="mt-16 flex justify-center">
-            <button className="px-10 py-4 bg-gradient-to-r from-[#D4AF37] via-[#FFD700] to-[#D4AF37] text-[#1A0703] text-sm font-black uppercase tracking-[0.2em] rounded-sm hover:brightness-110 transition-all shadow-[0_0_25px_rgba(212,175,55,0.3)]">
+            <Link
+              href="/support-us"
+              className="px-10 py-4 bg-gradient-to-r from-[#D4AF37] via-[#FFD700] to-[#D4AF37] text-[#1A0703] text-sm font-black uppercase tracking-[0.2em] rounded-sm hover:brightness-110 transition-all shadow-[0_0_25px_rgba(212,175,55,0.3)]"
+            >
               Learn More About Supporting Us
-            </button>
+            </Link>
           </div>
 
         </div>
