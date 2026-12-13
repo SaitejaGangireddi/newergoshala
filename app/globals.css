@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root{
+  --background:#FBF6E9;
+  --foreground:#2D1F14;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#FBF6E9;
+  color:#2D1F14;
+  font-family:var(--font-body);
+  overflow-x:hidden;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+img{
+  display:block;
+}
+
+section{
+  position:relative;
+}
+h1,h2,h3,h4,h5,h6{
+  font-family:var(--font-heading);
+}
