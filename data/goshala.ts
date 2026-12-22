@@ -14,7 +14,7 @@ export const FEATURED_IMAGES = {
   // Marked "This photo is must" by client
   ceremonyMustInclude:
     "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797915121/WhatsApp_Image_2026-12-20_at_4.45.42_PM_td04be.jpg",
-  // Marked "Main ayyagaru" by client
+  // Marked "Ayyagaru" by client
   mainAyyagaru:
     "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797915118/WhatsApp_Image_2026-12-20_at_4.46.49_PM_1_iy8ftz.jpg",
   ayyagaruWithCows:
@@ -117,8 +117,8 @@ export const GALLERY_PHOTOS: GalleryItem[] = [
   },
   {
     url: FEATURED_IMAGES.mainAyyagaru,
-    alt: "Main Ayyagaru performing Gow Pooja",
-    caption: "Main Ayyagaru Performing Sacred Gow Pooja",
+    alt: "Ayyagaru performing Gow Pooja",
+    caption: "Ayyagaru Performing Sacred Gow Pooja",
     category: "Ayyagaru",
   },
   {
